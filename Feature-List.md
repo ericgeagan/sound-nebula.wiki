@@ -16,7 +16,7 @@ Sound Nebula is an app that lets you listen to music! You can find songs, add ne
 * Logged-in users can add new songs (add title, genre, and album art).
 * Logged-in users can edit/delete their uploaded songs.
 
-## 3. Song Detail Page
+## 3. Song Detail Page (Likes & Comments)
 * Users can view details of a song (and how many likes and comments it has).
 * Logged-in users can like songs.
 * Logged-in users can add and delete their comments to a song.
