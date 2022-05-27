@@ -22,5 +22,7 @@ Sound Nebula is an app that lets you listen to music! You can find songs, add ne
 * Logged-in users can add and delete their comments to a song.
 
 ## 4. Playlists
-* Logged-in users can create playlists.
+* Logged-in users can view all their playlists & use it to autoplay songs.
+* Logged-in users can click on a playlist to view/play all its songs.
+* Logged-in users can create/delete playlists.
 * Logged-in users can add/remove songs to their playlists.
